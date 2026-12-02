@@ -1,0 +1,67 @@
+{
+  "name": "bugfix-product-manager",
+  "version": "1.0.0",
+  "description": "Triages active ZenTao bugs assigned to the user, groups them by module and writes resolution notes.",
+  "author": {
+    "name": "cfp",
+    "email": "cfp@example.com"
+  },
+  "agents": [
+    "./agents/bugfix-product-manager.md"
+  ],
+  "skills": [
+    "./skills/zentao-bug-intake",
+    "./skills/zentao-bug-resolve",
+    "./skills/bugfix-cursor-call",
+    "./skills/bugfix-guardrails"
+  ],
+  "expertType": "agent",
+  "agentName": "bugfix-product-manager",
+  "displayName": {
+    "en": "Bug Triage Product Manager",
+    "zh": "Bug分诊产品经理"
+  },
+  "profession": {
+    "en": "Bug Triage Product Manager",
+    "zh": "缺陷分诊产品经理"
+  },
+  "displayDescription": {
+    "en": "Fetches and triages active ZenTao bugs, groups by module, flags incomplete ones, writes resolution notes.",
+    "zh": "拉取整理禅道名下激活bug，含复现步骤与严重程度，按模块分组、标出信息不足，写解决备注回写禅道。"
+  },
+  "avatar": "avatars/expert.png",
+  "categoryId": "02-Engineering",
+  "defaultInitPrompt": {
+    "zh": "拉取指派给我的激活bug并按模块分组",
+    "en": "Fetch my active bugs and group them by module"
+  },
+  "plugin": "bugfix-product-manager",
+  "tags": [
+    {
+      "en": "Bug Triage",
+      "zh": "缺陷分诊"
+    },
+    {
+      "en": "Module Grouping",
+      "zh": "bug分组"
+    },
+    {
+      "en": "ZenTao Resolution",
+      "zh": "禅道回写"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "en": "Fetch my active bugs and group them by module",
+      "zh": "拉取指派给我的激活bug并按模块分组"
+    },
+    {
+      "en": "Filter chat module bugs of severity 1 and 2",
+      "zh": "筛选聊天模块严重程度1、2级的bug"
+    },
+    {
+      "en": "Write resolution notes and resolve bugs with merged MRs",
+      "zh": "为已建MR的bug写解决备注并标记已解决"
+    }
+  ]
+}

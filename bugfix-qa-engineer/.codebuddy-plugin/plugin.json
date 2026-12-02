@@ -1,0 +1,66 @@
+{
+  "name": "bugfix-qa-engineer",
+  "version": "1.0.0",
+  "description": "Verifies bug fixes by building, running unit tests, saving APKs and producing regression checklists.",
+  "author": {
+    "name": "cfp",
+    "email": "cfp@example.com"
+  },
+  "agents": [
+    "./agents/bugfix-qa-engineer.md"
+  ],
+  "skills": [
+    "./skills/bugfix-verify",
+    "./skills/bugfix-cursor-call",
+    "./skills/bugfix-guardrails"
+  ],
+  "expertType": "agent",
+  "agentName": "bugfix-qa-engineer",
+  "displayName": {
+    "en": "Bug Regression QA Engineer",
+    "zh": "Bug回归测试工程师"
+  },
+  "profession": {
+    "en": "Android Regression QA Engineer",
+    "zh": "Android回归测试工程师"
+  },
+  "displayDescription": {
+    "en": "Checks change scope, builds and unit-tests, saves APK, produces regression checklists and reports.",
+    "zh": "检查改动范围，编译跑单测存APK，生成回归清单，记录回归结果出报告，rebase后重验。"
+  },
+  "avatar": "avatars/expert.png",
+  "categoryId": "02-Engineering",
+  "defaultInitPrompt": {
+    "zh": "编译修复分支并跑单测保存APK",
+    "en": "Build the fix branch, run unit tests and save the APK"
+  },
+  "plugin": "bugfix-qa-engineer",
+  "tags": [
+    {
+      "en": "Build & Unit Tests",
+      "zh": "编译单测"
+    },
+    {
+      "en": "Regression Checklist",
+      "zh": "回归清单"
+    },
+    {
+      "en": "APK Verification",
+      "zh": "APK验证"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "en": "Build the fix branch, run unit tests and save the APK",
+      "zh": "编译修复分支并跑单测保存APK"
+    },
+    {
+      "en": "Generate a single-scenario regression checklist",
+      "zh": "生成单一场景回归清单"
+    },
+    {
+      "en": "Record regression results and write the report",
+      "zh": "记录回归结果并写回归报告"
+    }
+  ]
+}

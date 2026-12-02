@@ -1,0 +1,12 @@
+{
+  "name": "android-design-restore-tools",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Image tooling for asset audit, WebP conversion and screenshot comparison",
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "dependencies": {
+    "sharp": "0.35.5"
+  }
+}

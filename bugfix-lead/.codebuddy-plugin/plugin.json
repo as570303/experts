@@ -1,0 +1,66 @@
+{
+  "name": "bugfix-lead",
+  "version": "1.0.0",
+  "description": "Orchestrates the end-to-end Android bug fixing pipeline from ZenTao intake to MR delivery.",
+  "author": {
+    "name": "cfp",
+    "email": "cfp@example.com"
+  },
+  "agents": [
+    "./agents/bugfix-lead.md"
+  ],
+  "skills": [
+    "./skills/bugfix-orchestrator",
+    "./skills/bugfix-guardrails",
+    "./skills/bugfix-cursor-call"
+  ],
+  "expertType": "agent",
+  "agentName": "bugfix-lead",
+  "displayName": {
+    "en": "Bug Fix Lead",
+    "zh": "Bug主理人"
+  },
+  "profession": {
+    "en": "Defect Delivery Manager",
+    "zh": "缺陷交付经理"
+  },
+  "displayDescription": {
+    "en": "Orchestrates ZenTao bug fixing: gating G1-G5 checkpoints, dispatching members, tracking progress.",
+    "zh": "统筹禅道bug修复全流程，主持方案与回归确认点，调度团员修复验证，推送建MR并回写禅道。"
+  },
+  "avatar": "avatars/expert.png",
+  "categoryId": "02-Engineering",
+  "defaultInitPrompt": {
+    "zh": "帮我修复名下bug",
+    "en": "Fix the bugs assigned to me"
+  },
+  "plugin": "bugfix-lead",
+  "tags": [
+    {
+      "en": "Process Orchestration",
+      "zh": "流程推进"
+    },
+    {
+      "en": "ZenTao Bug Workflow",
+      "zh": "禅道bug流转"
+    },
+    {
+      "en": "GitLab MR",
+      "zh": "GitLab MR"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "en": "Fix the bugs assigned to me",
+      "zh": "帮我修复名下bug"
+    },
+    {
+      "en": "Resume the previous fixing run",
+      "zh": "继续上次的修复"
+    },
+    {
+      "en": "Show the fixing progress",
+      "zh": "看看修复进度"
+    }
+  ]
+}

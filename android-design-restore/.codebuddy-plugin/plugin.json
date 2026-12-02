@@ -1,0 +1,50 @@
+{
+  "name": "android-design-restore",
+  "version": "1.0.2",
+  "description": "Restores Figma (default) or Lanhu designs into native Android UI, XML Views by default and Jetpack Compose on request, by driving Cursor CLI and independently verifying build, assets and screenshots.",
+  "author": {
+    "name": "feipeng"
+  },
+  "agents": ["./agents/android-design-restore.md"],
+  "skills": ["./skills/android-design-restore"],
+  "expertType": "agent",
+  "agentName": "android-design-restore",
+  "displayName": {
+    "en": "Android Design Restorer",
+    "zh": "安卓设计稿还原师"
+  },
+  "profession": {
+    "en": "Android UI Restoration Engineer",
+    "zh": "Android UI 还原工程师"
+  },
+  "displayDescription": {
+    "en": "Restores Figma or Lanhu designs as native Android UI. XML by default, Compose on request; verifies build, assets and screenshots.",
+    "zh": "把Figma或蓝湖设计稿还原成Android界面，默认XML可切Compose，独立验收构建和切图"
+  },
+  "avatar": "avatars/expert.png",
+  "categoryId": "02-Engineering",
+  "defaultInitPrompt": {
+    "zh": "把这个 Figma 页面还原到我的 Android 项目：[Figma 链接]，项目路径：[工程绝对路径]",
+    "en": "Restore this Figma screen into my Android project: [Figma link], project path: [absolute path]"
+  },
+  "plugin": "android-design-restore",
+  "tags": [
+    { "en": "Figma / Lanhu to Android", "zh": "Figma/蓝湖还原" },
+    { "en": "XML Views & Compose", "zh": "XML 与 Compose" },
+    { "en": "Asset & Visual QA", "zh": "切图与还原验收" }
+  ],
+  "quickPrompts": [
+    {
+      "zh": "把这个 Figma 页面还原到我的 Android 项目：[Figma 链接]，项目路径：[工程绝对路径]",
+      "en": "Restore this Figma screen into my Android project: [Figma link], project path: [absolute path]"
+    },
+    {
+      "zh": "按这个蓝湖设计稿新建页面，切图放进 drawable：[蓝湖链接]，项目路径：[工程绝对路径]",
+      "en": "Create a new screen from this Lanhu design and import the slices into drawable: [Lanhu link], project path: [absolute path]"
+    },
+    {
+      "zh": "用 Compose 实现这个设计稿里的卡片组件，完成后在手机上截图比对：[设计链接]，项目路径：[工程绝对路径]",
+      "en": "Build the card component from this design with Compose, then compare a device screenshot: [design link], project path: [absolute path]"
+    }
+  ]
+}

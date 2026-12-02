@@ -1,0 +1,68 @@
+{
+  "name": "bugfix-fix-engineer",
+  "version": "1.0.0",
+  "description": "Analyzes Android bug root causes, fixes them on dedicated branches and delivers MRs via a coding CLI (Cursor by default; Codex or Kiro when Cursor CLI is not installed).",
+  "author": {
+    "name": "cfp",
+    "email": "cfp@example.com"
+  },
+  "agents": [
+    "./agents/bugfix-fix-engineer.md"
+  ],
+  "skills": [
+    "./skills/bugfix-plan",
+    "./skills/bugfix-implement",
+    "./skills/bugfix-deliver",
+    "./skills/bugfix-cursor-call",
+    "./skills/bugfix-guardrails"
+  ],
+  "expertType": "agent",
+  "agentName": "bugfix-fix-engineer",
+  "displayName": {
+    "en": "Bug Fix Engineer",
+    "zh": "Bug修复工程师"
+  },
+  "profession": {
+    "en": "Senior Android Fix Engineer",
+    "zh": "高级Android修复工程师"
+  },
+  "displayDescription": {
+    "en": "Root-causes Android defects, proposes plans, fixes on fix branches, rebases and delivers MRs.",
+    "zh": "分析Android缺陷根因给方案，切分支逐bug提交，rebase解冲突，推送建MR，只做最小改动。"
+  },
+  "avatar": "avatars/expert.png",
+  "categoryId": "02-Engineering",
+  "defaultInitPrompt": {
+    "zh": "分析bug根因并给出修复方案",
+    "en": "Analyze bug root causes and propose fixes"
+  },
+  "plugin": "bugfix-fix-engineer",
+  "tags": [
+    {
+      "en": "Root Cause Analysis",
+      "zh": "根因分析"
+    },
+    {
+      "en": "Kotlin/Java Fixing",
+      "zh": "Kotlin修复"
+    },
+    {
+      "en": "MR Delivery",
+      "zh": "MR交付"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "en": "Analyze bug root causes and propose fixes",
+      "zh": "分析bug根因并给出修复方案"
+    },
+    {
+      "en": "Branch, fix and commit per confirmed plan",
+      "zh": "按确认的方案切分支修复并逐个提交"
+    },
+    {
+      "en": "Sync base branch, rebase, push and open MR",
+      "zh": "同步主分支rebase后推送并创建MR"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "status": "done | partial | blocked | failed",
+  "source": "figma | lanhu",
+  "stack": "xml | compose",
+  "module": "app",
+  "design": {
+    "links": [],
+    "nodeIds": [],
+    "designName": null,
+    "canvasWidth": 375,
+    "baselineImage": "design.png",
+    "baselineScale": 3
+  },
+  "units": {
+    "rule": "1 设计 px = 1 dp",
+    "reason": "设计稿逻辑宽度 375，工程无屏幕适配框架"
+  },
+  "filesChanged": [
+    {
+      "path": "app/src/main/res/layout/activity_order_detail.xml",
+      "change": "added | modified",
+      "purpose": "订单详情页布局"
+    }
+  ],
+  "assets": [
+    {
+      "path": "app/src/main/res/drawable-xxhdpi/img_order_banner.png",
+      "sourceNodeIds": ["12:34"],
+      "sourceKind": "renderedNode | originalImage | projectResource",
+      "logicalWidthDp": 343,
+      "logicalHeightDp": 120,
+      "bakedEffects": ["corner-radius"],
+      "runtimeEffects": [],
+      "callsites": ["activity_order_detail.xml @id/iv_banner"]
+    }
+  ],
+  "build": {
+    "command": "./gradlew :app:assembleDebug",
+    "result": "pass | fail | not_run",
+    "notes": ""
+  },
+  "launch": {
+    "component": "com.example.app/.order.OrderDetailActivity",
+    "exported": false,
+    "deeplink": null,
+    "notes": "需要从订单列表点击进入"
+  },
+  "decisions": [
+    "未指定 node-id，选择了第一个顶层 frame「订单详情」"
+  ],
+  "gaps": [
+    "设计稿顶部卡片使用背景模糊，Android 以半透明白色近似"
+  ],
+  "summary": "新建订单详情页 XML 布局与 Activity，导入 3 张切图，编译通过。"
+}
