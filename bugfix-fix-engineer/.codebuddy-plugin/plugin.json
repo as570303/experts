@@ -1,6 +1,6 @@
 {
   "name": "bugfix-fix-engineer",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Analyzes Android bug root causes, fixes them on dedicated branches and delivers MRs via a coding CLI (Cursor by default; Codex or Kiro when Cursor CLI is not installed).",
   "author": {
     "name": "cfp",

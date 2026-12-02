@@ -1,6 +1,6 @@
 {
   "name": "bugfix-qa-engineer",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Verifies bug fixes by building, running unit tests, saving APKs and producing regression checklists.",
   "author": {
     "name": "cfp",

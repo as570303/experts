@@ -1,6 +1,6 @@
 {
   "name": "bugfix-product-manager",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Triages active ZenTao bugs assigned to the user, groups them by module and writes resolution notes.",
   "author": {
     "name": "cfp",

@@ -1,6 +1,6 @@
 {
   "name": "android-design-restore",
-  "version": "1.0.2",
+  "version": "1.1.0",
   "description": "Restores Figma (default) or Lanhu designs into native Android UI, XML Views by default and Jetpack Compose on request, by driving Cursor CLI and independently verifying build, assets and screenshots.",
   "author": {
     "name": "feipeng"

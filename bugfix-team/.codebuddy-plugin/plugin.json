@@ -1,6 +1,6 @@
 {
   "name": "bugfix-team",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "A four-role squad that fixes all ZenTao bugs assigned to the user from intake to resolution.",
   "author": {
     "name": "cfp",
